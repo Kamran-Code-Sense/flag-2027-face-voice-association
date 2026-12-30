@@ -1,0 +1,12 @@
+{
+  "name": "pool_b_seeds57",
+  "description": "Pool B's HELM and deep heads trained again on seeds 57 to 71 (a second draw of pool B's recipe), fused.",
+  "pools": [
+    {
+      "name": "pool_b",
+      "external_speakers": 16978,
+      "helm": "helm_pool_b_seeds57",
+      "deep": "deep_pool_b_seeds57"
+    }
+  ]
+}

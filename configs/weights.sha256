@@ -1,0 +1,28 @@
+# The weight files the submitted features were made with: sha256, size in bytes, file.
+# `python -m voxvisage check-weights` compares the files on this machine with this record.
+#
+# Hugging Face Hub files are named <repository>@<revision>/<file> and are looked up in the Hub's cache.
+# clip_face, resnet_tdnn and wavlm load the Hub's current revision of their model: these are the revisions they loaded.
+a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb  1710540580  openai/clip-vit-large-patch14@32bd64288804d66eefd0ccbe215aa642df71cc41/model.safetensors
+8a09b467700c58138c29d53c605b34ebc69beaadd13274a8a2af8ad2c2f4032a  4519  openai/clip-vit-large-patch14@32bd64288804d66eefd0ccbe215aa642df71cc41/config.json
+910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd  316  openai/clip-vit-large-patch14@32bd64288804d66eefd0ccbe215aa642df71cc41/preprocessor_config.json
+1b3855331251893c5ae1eacfe01d3b8f2c6d80606135fc450765fc34ba8598c3  1630  speechbrain/spkrec-resnet-voxceleb@be9f369e6bb16183244f4c47c7251f447e7babca/hyperparams.yaml
+120a15c709add1679286fbf1e71d89ca4ed43981c189eecda60fd02343a00738  62001543  underdogliu1005/spkrec-resnet-voxceleb@2986f22a0fee4937db66d4ad3011785f6657fd2a/embedding_model.ckpt
+2709a22f8ce811352743154a7a4b23fe22142e5f50f205225c10e8405630139f  7378804  underdogliu1005/spkrec-resnet-voxceleb@2986f22a0fee4937db66d4ad3011785f6657fd2a/classifier.ckpt
+e906bce2fa42fb497a1d1a9ecf81548adb7e03b12a5644e32d2f42f0d6500fad  404547053  microsoft/wavlm-base-plus-sv@feb593a6c23c1cc3d9510425c29b0a14d2b07b1e/pytorch_model.bin
+c6ac8c0ce55b18d4612677931036fe5ce78093e87361c552a173f00a0bb07514  58639  microsoft/wavlm-base-plus-sv@feb593a6c23c1cc3d9510425c29b0a14d2b07b1e/config.json
+99272fe8ccfab114b68b478681ea47ee3a1ce62bb788cb92dd6e4f69fb1f1da2  215  microsoft/wavlm-base-plus-sv@feb593a6c23c1cc3d9510425c29b0a14d2b07b1e/preprocessor_config.json
+# wavlm-base-plus-sv: the revision below (the Hub's refs/pr/8) holds model.safetensors, a conversion of the main
+# revision's pytorch_model.bin with the same tensors.
+94c3defe08248d81c7b2bd0a058ea9985269cefed13076434669c47fade41182  404479908  microsoft/wavlm-base-plus-sv@1bfd64eca136543feb28c5ffaf05381c6af33121/model.safetensors
+#
+# InsightFace files are named <pack>/<file> and are looked up in ~/.insightface/models.
+# face_biometrics uses the pack's detector (scrfd_10g_bnkps) and its 68-landmark network (1k3d68).
+df5c06b8a0c12e422b2ed8947b8869faa4105387f199c477af038aa01f9a45cc  143607619  antelopev2/1k3d68.onnx
+f001b856447c413801ef5c42091ed0cd516fcd21f2d6b79635b1e733a7109dbf  5030888  antelopev2/2d106det.onnx
+4fde69b1c810857b88c64a335084f1c3fe8f01246c9a191b48c7bb756d6652fb  1322532  antelopev2/genderage.onnx
+4ab1d6435d639628a6f3e5008dd4f929edf4c4124b1a7169e1048f9fef534cdf  260665334  antelopev2/glintr100.onnx
+5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91  16923827  antelopev2/scrfd_10g_bnkps.onnx
+#
+# Not listed, because their extractors pin them: vggface_dag, ecapa_vox2 and ecapa2 load one fixed Hub revision each,
+# and redimnet2 checks its release file's sha256 before loading it.

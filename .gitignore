@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv*/
+build/
+dist/
+
+# Data, features, saved heads and outputs stay outside git.
+data/
+models/
+reports/
+stage1/
+out/
+*.zip
+*.pt
+*.npz
+*.npy

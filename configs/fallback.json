@@ -1,0 +1,11 @@
+{
+  "name": "fallback",
+  "description": "Two heads pretrained on VoxCeleb2 only: the HELM and deep heads fused.",
+  "pools": [
+    {
+      "name": "voxceleb2",
+      "helm": "helm_voxceleb2",
+      "deep": "deep_voxceleb2"
+    }
+  ]
+}

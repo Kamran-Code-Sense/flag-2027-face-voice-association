@@ -1,0 +1,11 @@
+# Environment "vision": the extractors clip_face, vggface_dag and ecapa2.
+# The versions the submitted features were made with (full list: requirements/frozen/vision.txt).
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+transformers==5.18.0
+huggingface-hub==2.2.0
+safetensors==0.8.0
+pillow==12.3.0
+soundfile==0.14.0
+scipy==1.17.1
+numpy==2.4.6

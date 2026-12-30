@@ -1,0 +1,7 @@
+# Environment "landmarks": the extractor face_biometrics.
+# The versions the submitted features were made with (full list: requirements/frozen/landmarks.txt).
+insightface==2.0
+onnxruntime==1.30.0
+opencv-python==5.0.0.93
+pillow==12.3.0
+numpy==2.4.6

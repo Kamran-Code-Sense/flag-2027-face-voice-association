@@ -1,0 +1,10 @@
+# Environment "wavlm": the extractor wavlm.
+# The versions the submitted features were made with (full list: requirements/frozen/wavlm.txt).
+torch==2.14.1
+torchaudio==2.11.0
+transformers==5.18.0
+huggingface-hub==1.33.0
+safetensors==0.8.0
+soundfile==0.14.0
+scipy==1.17.1
+numpy==2.4.6

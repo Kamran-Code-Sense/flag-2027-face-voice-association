@@ -1,0 +1,18 @@
+{
+  "name": "final",
+  "description": "Four heads on two pretraining pools: each pool's HELM and deep heads fused, then the two pools fused.",
+  "pools": [
+    {
+      "name": "pool_a",
+      "external_speakers": 12232,
+      "helm": "helm_pool_a",
+      "deep": "deep_pool_a"
+    },
+    {
+      "name": "pool_b",
+      "external_speakers": 16978,
+      "helm": "helm_pool_b",
+      "deep": "deep_pool_b"
+    }
+  ]
+}

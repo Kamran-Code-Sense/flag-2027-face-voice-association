@@ -1,0 +1,7 @@
+# Environment "heads": scoring, fusion and training (what `pip install -e .` needs, pinned).
+# The versions the submitted scores were made with (full list: requirements/frozen/heads.txt).
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+numpy==2.4.6
+pandas==3.0.6
+scikit-learn==1.9.1
